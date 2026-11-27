@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Fraunces, Instrument_Sans } from "next/font/google";
 import "./globals.css";
 import { Pied } from "./components/Pied";
+import { Analytics } from "@vercel/analytics/next";
 
 const titre = Fraunces({
   subsets: ["latin"],
@@ -46,6 +47,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="font-texte antialiased">
         {children}
         <Pied />
+        <Analytics />
       </body>
     </html>
   );

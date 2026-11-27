@@ -62,7 +62,9 @@ export default function Page() {
 
       <H>Cookies</H>
       <p>
-        Ce site n’utilise aucun cookie publicitaire. La page de paiement Stripe
+        Ce site mesure sa fréquentation (pages vues, pays, type d’appareil)
+        avec Vercel Web Analytics, sans cookie et sans te suivre d’un site à
+        l’autre. Il n’utilise aucun cookie publicitaire. La page de paiement Stripe
         peut déposer ses propres cookies, nécessaires au paiement sécurisé.
       </p>
 
